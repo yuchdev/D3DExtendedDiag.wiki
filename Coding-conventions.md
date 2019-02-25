@@ -28,3 +28,4 @@ This is done because more complicated layout creates a complication for moc-file
 
 For the build system, CMake is used. It should be treated as a production code and is maintained as a part of the codebase
 
+We can use this tutorial as a starting point: [Modern Cmake](https://cliutils.gitlab.io/modern-cmake/)
