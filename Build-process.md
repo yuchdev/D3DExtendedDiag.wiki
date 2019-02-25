@@ -46,3 +46,7 @@ https://cmake.org/Bug/view.php?id=15670
 https://gitlab.kitware.com/cmake/cmake/commit/3f077996f58ca905125fc2387614b24c68c6f09e  
 https://github.com/floooh/fips/issues/84  
 http://stackoverflow.com/questions/31857315/how-can-i-use-cmake-to-generate-windows-10-universal-project  
+
+## Build configuration
+
+If you want to compile statically-linked configuration, do not pass any additional params to `cmake` script. If you want it to be based on shared modules, pass `-DSHARED`
