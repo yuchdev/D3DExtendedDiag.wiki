@@ -9,17 +9,17 @@ Example:
 `cmake .. -DCMAKE_PREFIX_PATH=C:/Qt/5.10/msvc2015 -DOPENSSL_ROOT_DIR=C:\openssl\x32\static`
 
 ### Differences between 32- and 64-bit versions
-We will start from supporting 64-bit version, however, there are many people still using 32-bit systems. In that case appropriate path should be dynamically added to PATH enviromnet variable by `CMakeLists` script.
+We will start from supporting 64-bit version, however, there are many people still using 32-bit systems. In that case, appropriate path should be dynamically added to PATH environment variable by `CMakeLists` script.
 
 ### Path to Boost
 
-In most of cases cmake perfectly finds Boost using standard script FindBoost.cmake. However, if your path differs from stanrard, you should set it explicitly
+In most of the cases Cmake perfectly finds Boost using standard script FindBoost.cmake. However, if your path differs from standard, you should set it explicitly
 
 Just set the path to the whole Boost framework with all libraries and includes
 
 `-DBOOST_ROOTDIR=D:/boost/`
 
-Or of you want to set only the path to libraries
+Or if you want to set only the path to libraries
 
 `-DBOOST_LIBRARYDIR=c:/boost/lib32-msvc-14.0`
 
@@ -27,9 +27,9 @@ Or of you want to set only the path to libraries
 
 **Problem:**
   
-During cmake generation on different systen Target Platform error may appear. Cmake finishes its work without any errors, however, compilation fails with hundreds of errors looks like `Constant is too big`. 
+During Cmake generation on different systems, Target Platform error may appear. Cmake finishes its work without any errors, however, compilation fails with hundreds of errors looks like `Constant is too big`. 
 
-**Решение:**  
+**Solution:**  
 
 This is connected to define NTDDI_VERSION and could be solved by explicit setting the target platform
 
