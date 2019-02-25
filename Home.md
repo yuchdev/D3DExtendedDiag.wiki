@@ -1,5 +1,7 @@
-3D Extended Diagnostic Utility Wiki
+# 3D Extended Diagnostic Utility Wiki
 
 [[Coding conventions]]
+
+[[Build process]]
 
 
