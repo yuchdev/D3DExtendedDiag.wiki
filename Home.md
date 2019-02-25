@@ -4,4 +4,6 @@
 
 [[Build process]]
 
+[[Project structure]]
+
 
