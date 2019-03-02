@@ -2,7 +2,10 @@ Coding convention is flexible, but within one subproject the code should follow 
 
 * We won't be inventing anything new, for general C++ code the most suitable convention is [Google Coding Standard](https://google.github.io/styleguide/cppguide.html)
 
-* Exceptions from Google Standard: we allow C++ exceptions, we prefer `#pragma once` instead of `#define` guard, as it is supported by most of the modern compilers
+* Exceptions from Google Standard:
+    * we allow C++ exceptions
+    * we prefer `#pragma once` instead of `#define` guard, as it is supported by most of the modern compilers
+    * we use `using namespace mynamespace;` in the paired *.cpp file, i.e. if `myclass.h` contains `namespace mynamespace { }`, myclass.cpp allows `using namespace mynamespace;`
 
 * For GUI components implemented using Qt framework code standard is [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)
 
